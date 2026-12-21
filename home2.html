@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="description" content="A high-level preview of network engineering, security operations, automation, and technical delivery experience.">
+    <title>Home 2 | Reen's Tech Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vault-portfolio.css">
+    <style>
+        .hero-wrapper, .hero {
+            background: #FFF8F0 !important;
+            background-color: #FFF8F0 !important;
+        }
+
+        h1, h2, h3, .section-title, nav a, .btn {
+            font-family: 'VT323', monospace !important;
+            letter-spacing: 1px;
+        }
+
+        h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
+        .section-title { font-size: 2.8rem !important; }
+        nav a { font-size: 1.4rem !important; }
+
+        .resume-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+        }
+
+        .resume-tags span {
+            padding: 0.55rem 1rem;
+            border: 1px solid rgba(74, 124, 143, 0.2);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.75);
+            color: var(--text-medium);
+            font-size: 0.9rem;
+        }
+
+        .feature-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .resume-card-copy {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(74, 124, 143, 0.18);
+            border-radius: 24px;
+            box-shadow: 0 12px 32px rgba(74, 124, 143, 0.12);
+        }
+
+        .resume-card-copy h3 {
+            margin: 0.75rem 0;
+            color: #3D6B7F;
+            font-family: 'Fredoka', sans-serif !important;
+            font-size: 1.45rem;
+            letter-spacing: normal;
+        }
+
+        .resume-card-copy p,
+        .resume-card-copy li {
+            color: #5A7A8A;
+            line-height: 1.7;
+        }
+
+        .resume-card-copy ul {
+            margin: 1rem 0 0 1.25rem;
+        }
+
+        .resume-card-copy li {
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-focus {
+            margin-top: 2rem;
+            padding: 2rem;
+            border-radius: 24px;
+            background: rgba(181, 234, 215, 0.18);
+            text-align: center;
+        }
+
+        .resume-focus h3 {
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+            font-family: 'Fredoka', sans-serif !important;
+            font-size: 1.5rem;
+            letter-spacing: normal;
+        }
+
+        .resume-focus p {
+            max-width: 760px;
+            margin: 0 auto;
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="float-decoration sparkle sparkle-1">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 0L22.5 17.5L40 20L22.5 22.5L20 40L17.5 22.5L0 20L17.5 17.5L20 0Z" fill="#FFB4A2" opacity="0.6"/>
+        </svg>
+    </div>
+    <div class="float-decoration sparkle sparkle-2">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 0L17 13L30 15L17 17L15 30L13 17L0 15L13 13L15 0Z" fill="#D4C5F9" opacity="0.6"/>
+        </svg>
+    </div>
+
+    <header>
+        <div class="header-wrapper">
+            <div class="logo" style="font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
+                <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="45" r="35" fill="#FFB4A2"/>
+                    <circle cx="38" cy="38" r="5" fill="#8DC4B2"/>
+                    <circle cx="62" cy="38" r="5" fill="#8DC4B2"/>
+                    <path d="M35 55Q50 65 65 55" stroke="#8DC4B2" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <circle cx="30" cy="35" r="8" fill="#FFD4C4"/>
+                    <circle cx="70" cy="35" r="8" fill="#FFD4C4"/>
+                </svg>
+                reens-tech
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="mainNav">
+                <a href="index.html">~/home</a>
+                <a href="#projects">~/vault</a>
+                <a href="clean-slate.html">~/clean-slate</a>
+                <a href="pam-systems.html">~/credentials</a>
+                <a href="gadgets.html">~/gadgets</a>
+                <a href="#about">~/about</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero-wrapper">
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Network Security &amp; Technical Product Delivery</h1>
+                <p>CCNA-certified network professional focused on secure infrastructure, access governance, resilient service delivery, and practical automation. I connect technical teams and business needs through clear planning, thoughtful risk management, and reliable execution.</p>
+                <div class="hero-buttons">
+                    <a href="#experience" class="btn btn-primary">Professional Experience</a>
+                    <a href="#skills" class="btn btn-secondary">Technical Skills</a>
+                </div>
+                <div class="resume-tags" aria-label="Professional focus areas">
+                    <span>Network Engineering</span>
+                    <span>Security Operations</span>
+                    <span>Technical Product Delivery</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+                    <img class="hero-illustration active" src="images/hero-network.svg" alt="Illustration of connected network systems">
+                    <img class="hero-illustration" src="images/hero-security.svg" alt="Illustration of a shield protecting a network">
+                    <img class="hero-illustration" src="images/hero-cloud.svg" alt="Illustration of secure cloud infrastructure">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="todays-special" aria-labelledby="featured-title">
+        <div class="special-container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <span class="special-badge">SECURITY · NETWORKS · DELIVERY</span>
+                <h2 class="section-title" id="featured-title" style="margin-bottom: 0.5rem;">Reliable Infrastructure, Thoughtfully Delivered</h2>
+                <p class="section-subtitle">A high-level view of the work: reduce operational risk while keeping essential services secure and dependable.</p>
+            </div>
+
+            <div class="special-content">
+                <div class="special-image">
+                    <img src="images/featured-lab-perimeter.svg" alt="Illustration of a protected network perimeter">
+                    <span class="special-tag">Professional Focus</span>
+                    <div class="stock-indicator">
+                        <div>Approach: <strong>Secure &amp; collaborative</strong></div>
+                        <div class="stock-bar"><div class="stock-fill" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="special-details">
+                    <h2>From operational needs to secure outcomes</h2>
+                    <div class="special-price-row">
+                        <span class="special-original-price">PLAN</span>
+                        <span class="special-price">Deliver</span>
+                        <span class="special-discount">Improve</span>
+                    </div>
+                    <p class="special-description">Experience spans security policy and access reviews, infrastructure change delivery, load-balancer operations, vulnerability remediation, and coordination across technical and business teams.</p>
+                    <div class="countdown-container">
+                        <div class="countdown-label">Areas of focus:</div>
+                        <div class="countdown">
+                            <div class="countdown-item"><span class="countdown-number">01</span><span class="countdown-label-text">Networks</span></div>
+                            <div class="countdown-item"><span class="countdown-number">02</span><span class="countdown-label-text">Security</span></div>
+                            <div class="countdown-item"><span class="countdown-number">03</span><span class="countdown-label-text">Automation</span></div>
+                            <div class="countdown-item"><span class="countdown-number">04</span><span class="countdown-label-text">Delivery</span></div>
+                        </div>
+                    </div>
+                    <div class="special-cta">
+                        <a href="#experience" class="btn-special" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;"><span>Explore Experience</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="skills">
+        <h2 class="section-title">Core Skills</h2>
+        <p class="section-subtitle">A broad toolkit for networks, security, and dependable delivery</p>
+        <div class="features-grid">
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🌐</div>
+                <h3>Network Engineering</h3>
+                <p>Routing, switching, segmentation, VPNs, service-provider concepts, redundancy, and practical troubleshooting across complex environments.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🛡️</div>
+                <h3>Security Operations</h3>
+                <p>Firewall policy, access governance, load balancing, vulnerability remediation, secure configuration, and credential lifecycle practices.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">⚙️</div>
+                <h3>Automation &amp; Delivery</h3>
+                <p>Python-based tooling, configuration automation, API workflows, Agile planning, clear documentation, and cross-team coordination.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="menu" id="projects">
+        <div class="menu-container">
+            <h2 class="section-title">Selected Projects &amp; Initiatives</h2>
+            <p class="section-subtitle">Generalized summaries focused on approach and outcomes</p>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="images/artifact-siem.svg" alt="Illustration of a security monitoring dashboard">
+                        <div class="menu-item-overlay"></div>
+                        <span class="menu-item-badge">Security Analytics</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Vulnerability Insights Dashboard</h3>
+                            <span class="menu-item-price">Project</span>
+                        </div>
+                        <p>Built a lightweight tool to organize public vulnerability information, support risk-based prioritization, and produce remediation summaries for a lab environment.</p>
+                        <div class="menu-item-tags"><span class="tag">Risk prioritization</span><span class="tag">Automation</span></div>
+                    </div>
+                </article>
+
+                <article class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="images/artifact-vlan.svg" alt="Illustration of access controls across segmented networks">
+                        <div class="menu-item-overlay"></div>
+                        <span class="menu-item-badge">Access Governance</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Credential Lifecycle Workflows</h3>
+                            <span class="menu-item-price">Initiative</span>
+                        </div>
+                        <p>Outlined repeatable processes for credential rotation and verification, emphasizing least privilege, secure transport, and clear operational guidance.</p>
+                        <div class="menu-item-tags"><span class="tag">Secure operations</span><span class="tag">Documentation</span></div>
+                    </div>
+                </article>
+
+                <article class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="images/artifact-packet-analysis.svg" alt="Illustration of network troubleshooting and traffic analysis">
+                        <div class="menu-item-overlay"></div>
+                        <span class="menu-item-badge">Service Reliability</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Guided Network Troubleshooting</h3>
+                            <span class="menu-item-price">Prototype</span>
+                        </div>
+                        <p>Explored a voice-enabled assistant concept that turns common connectivity symptoms and service-health signals into structured troubleshooting steps.</p>
+                        <div class="menu-item-tags"><span class="tag">Problem solving</span><span class="tag">Service health</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="clean-slate" id="experience" aria-labelledby="experience-title">
+        <div class="clean-slate-container">
+            <div class="clean-slate-intro">
+                <span class="clean-slate-eyebrow">PROFESSIONAL EXPERIENCE</span>
+                <h2 class="section-title" id="experience-title">Network Operations &amp; Security Delivery</h2>
+                <p class="section-subtitle">A high-level summary of responsibilities, with organization and customer details intentionally omitted.</p>
+            </div>
+
+            <div class="clean-slate-grid">
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">PRODUCT · SECURITY · DELIVERY</span>
+                    <h3>Technical Product &amp; Security Operations</h3>
+                    <p>Coordinate infrastructure changes from request review through implementation and documentation, aligning teams on scope, risk, dependencies, and operational readiness.</p>
+                </article>
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">NETWORKS · SUPPORT · RELIABILITY</span>
+                    <h3>Network Support &amp; Troubleshooting</h3>
+                    <p>Diagnose connectivity, authentication, VPN, wireless, and service issues; translate symptoms into clear findings, timely updates, and actionable resolutions.</p>
+                </article>
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">AUTOMATION · IMPROVEMENT</span>
+                    <h3>Process &amp; Risk Reduction</h3>
+                    <p>Identify repetitive or error-prone tasks and shape them into documented, automatable workflows that improve consistency and reduce operational exposure.</p>
+                </article>
+            </div>
+
+            <div class="resume-focus">
+                <h3>How I work</h3>
+                <p>Bring technical depth and delivery discipline together: understand the problem, make risk visible, coordinate the right people, document decisions, and improve the process over time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About &amp; Credentials</h2>
+                <p>I work at the intersection of network engineering, security operations, and technical product delivery. I enjoy turning complex operational needs into practical, secure, and repeatable solutions.</p>
+                <p><strong>Certifications &amp; learning:</strong></p>
+                <p>• CCNA-certified network professional</p>
+                <p>• SAFe Agilist certification</p>
+                <p>• CompTIA Security+ studies in progress</p>
+                <p><strong>Academic foundation:</strong> Networking, information technology security, systems administration, and cloud services.</p>
+                <a href="index.html" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Return to Main Portfolio</a>
+            </div>
+            <div class="about-image">
+                <img src="images/about-tech.svg" alt="Illustration of a laptop, network nodes, and a cybersecurity shield">
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="focus-title">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon" aria-hidden="true">🧭</div>
+                <h2 id="focus-title">Current Focus</h2>
+                <p>Growing into broader security ownership while building resilient infrastructure, useful automation, and clear delivery practices.</p>
+                <div class="newsletter-benefits">
+                    <div class="newsletter-benefit">Security portfolio ownership</div>
+                    <div class="newsletter-benefit">Reliable infrastructure</div>
+                    <div class="newsletter-benefit">Practical automation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Professional Focus</h3>
+                    <p>Technical product delivery, network engineering, and security operations.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Core Themes</h3>
+                    <p>Secure access · Service reliability · Automation · Risk reduction</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Preview Notes</h3>
+                    <p>This concept page intentionally omits employer, customer, school, contact, and infrastructure identifiers.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>Home 2 · High-level résumé portfolio preview</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('active');
+                document.querySelector('.menu-toggle').classList.remove('active');
+            });
+        });
+
+        const graphics = Array.from(document.querySelectorAll('.hero-illustration'));
+        let currentGraphic = 0;
+        if (graphics.length > 1) {
+            setInterval(() => {
+                graphics[currentGraphic].classList.remove('active');
+                currentGraphic = (currentGraphic + 1) % graphics.length;
+                graphics[currentGraphic].classList.add('active');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
