@@ -1846,7 +1846,7 @@ body .nav-link:hover,
 body nav a.active,
 body .nav-link.active {
 	color: #17131D;
-	background: #F2B9E6;
+	background: #D4C8F5;
 	border-color: #17131D;
 	border-radius: 2px;
 	box-shadow: 3px 3px 0 #17131D;
@@ -1899,9 +1899,29 @@ body .resume-overview::after {
 		linear-gradient(#F2B9E6, #F2B9E6) right 9px center / 10px 10px no-repeat,
 		linear-gradient(#17131D, #17131D) right 29px center / 14px 14px no-repeat,
 		linear-gradient(#B9D7E8, #B9D7E8) right 31px center / 10px 10px no-repeat,
-		#F2B9E6;
+		var(--window-bar, #B9D7E8);
 	border-bottom: 2px solid #17131D;
 	pointer-events: none;
+}
+
+body :is(.feature-card, .menu-item, .clean-slate-card, .content-card, .pam-card):nth-child(5n + 1)::after {
+	--window-bar: #F2B9E6;
+}
+
+body :is(.feature-card, .menu-item, .clean-slate-card, .content-card, .pam-card):nth-child(5n + 2)::after {
+	--window-bar: #C5E7D7;
+}
+
+body :is(.feature-card, .menu-item, .clean-slate-card, .content-card, .pam-card):nth-child(5n + 3)::after {
+	--window-bar: #B9D7E8;
+}
+
+body :is(.feature-card, .menu-item, .clean-slate-card, .content-card, .pam-card):nth-child(5n + 4)::after {
+	--window-bar: #D4C8F5;
+}
+
+body :is(.feature-card, .menu-item, .clean-slate-card, .content-card, .pam-card):nth-child(5n)::after {
+	--window-bar: #F6E5B5;
 }
 
 body .special-content::after,
@@ -1958,7 +1978,7 @@ body .btn-special,
 body .newsletter-submit,
 body .back-button {
 	color: #17131D;
-	background: #F2B9E6;
+	background: #C5E7D7;
 	border: 2px solid #17131D;
 	border-radius: 2px;
 	box-shadow: 4px 4px 0 #17131D;
@@ -1966,6 +1986,10 @@ body .back-button {
 
 body .btn-secondary {
 	background: #B9D7E8;
+}
+
+body .newsletter-submit {
+	background: #D4C8F5;
 }
 
 body .btn:hover,
@@ -1982,7 +2006,7 @@ body .special-tag {
 	position: static;
 	display: inline-block;
 	color: #17131D;
-	background: #F2B9E6;
+	background: #F6E5B5;
 	border: 2px solid #17131D;
 	border-radius: 2px;
 	box-shadow: none;
@@ -2163,7 +2187,7 @@ body .copyright a {
 
 body .content-card a {
 	color: #17131D;
-	background: #F2B9E6;
+	background: #C5E7D7;
 	border: 2px solid #17131D;
 	border-radius: 2px;
 	box-shadow: 3px 3px 0 #17131D;
@@ -2196,7 +2220,7 @@ body .social-links a {
 
 body .special-discount {
 	color: #17131D;
-	background: #F2B9E6;
+	background: #F6E5B5;
 	border: 2px solid #17131D;
 	border-radius: 2px;
 	box-shadow: none;
@@ -2204,7 +2228,7 @@ body .special-discount {
 
 body .newsletter-benefit::before {
 	color: #17131D;
-	background: #F2B9E6;
+	background: #C5E7D7;
 	border: 1px solid #17131D;
 	border-radius: 0;
 }

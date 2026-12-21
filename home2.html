@@ -293,8 +293,11 @@
             <div class="newsletter-content">
                 <div class="newsletter-icon" aria-hidden="true">📡</div>
                 <h2 id="ping-title">Send a Ping!</h2>
-                <p>Want to discuss networking, security, or a technical project? Reach out directly.</p>
-                <a class="newsletter-submit" href="mailto:reenstech@gmail.com" style="display: inline-block; text-decoration: none;">Email Me</a>
+                <p>Want to discuss networking, security, or a technical project? Send a ping to open your email app.</p>
+                <form class="newsletter-form" id="ping-form" action="mailto:reenstech@gmail.com">
+                    <input type="email" class="newsletter-input" id="ping-email" placeholder="your.email@domain.com" aria-label="Your email address" required>
+                    <button type="submit" class="newsletter-submit">Send Ping ✨</button>
+                </form>
                 <div class="newsletter-benefits">
                     <div class="newsletter-benefit">Network Engineering</div>
                     <div class="newsletter-benefit">Cybersecurity</div>
@@ -346,6 +349,13 @@
             });
         });
 
+        document.getElementById('ping-form').addEventListener('submit', event => {
+            event.preventDefault();
+            const email = document.getElementById('ping-email').value;
+            const subject = encodeURIComponent('A ping from your portfolio');
+            const body = encodeURIComponent(`Hi Reen,\n\nMy email: ${email}\n\n`);
+            window.location.href = `mailto:reenstech@gmail.com?subject=${subject}&body=${body}`;
+        });
     </script>
 </body>
 </html>
