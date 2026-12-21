@@ -49,57 +49,62 @@
             font-size: 3rem;
         }
 
-        .resume-card-copy {
-            padding: 2rem;
-            background: rgba(255, 255, 255, 0.85);
-            border: 1px solid rgba(74, 124, 143, 0.18);
+        .resume-eyebrow {
+            display: inline-block;
+            color: #4A7C8F;
+            font-family: 'VT323', monospace;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+        }
+
+        .resume-overview {
+            display: grid;
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: 2.5rem;
+            align-items: center;
+            padding: 2.5rem;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.82);
+            box-shadow: 0 20px 60px rgba(90, 74, 106, 0.12);
+        }
+
+        .resume-overview-image {
+            padding: 1.5rem;
             border-radius: 24px;
-            box-shadow: 0 12px 32px rgba(74, 124, 143, 0.12);
+            background: linear-gradient(135deg, var(--mint-light), var(--lavender-light));
         }
 
-        .resume-card-copy h3 {
-            margin: 0.75rem 0;
-            color: #3D6B7F;
-            font-family: 'Fredoka', sans-serif !important;
-            font-size: 1.45rem;
-            letter-spacing: normal;
+        .resume-overview-image img {
+            display: block;
+            width: 100%;
+            height: auto;
         }
 
-        .resume-card-copy p,
-        .resume-card-copy li {
-            color: #5A7A8A;
-            line-height: 1.7;
-        }
-
-        .resume-card-copy ul {
-            margin: 1rem 0 0 1.25rem;
-        }
-
-        .resume-card-copy li {
-            margin-bottom: 0.5rem;
-        }
-
-        .resume-focus {
-            margin-top: 2rem;
-            padding: 2rem;
-            border-radius: 24px;
-            background: rgba(181, 234, 215, 0.18);
-            text-align: center;
-        }
-
-        .resume-focus h3 {
-            margin-bottom: 0.75rem;
+        .resume-overview-copy h3 {
+            margin-bottom: 1rem;
             color: var(--text-dark);
             font-family: 'Fredoka', sans-serif !important;
-            font-size: 1.5rem;
+            font-size: 1.7rem;
             letter-spacing: normal;
         }
 
-        .resume-focus p {
-            max-width: 760px;
-            margin: 0 auto;
+        .resume-overview-copy p {
             color: var(--text-medium);
             line-height: 1.8;
+        }
+
+        .resume-overview-copy .resume-tags {
+            justify-content: flex-start;
+        }
+
+        @media (max-width: 768px) {
+            .resume-overview {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 1.5rem;
+            }
         }
     </style>
 </head>
@@ -141,6 +146,7 @@
                 <a href="pam-systems.html">~/credentials</a>
                 <a href="gadgets.html">~/gadgets</a>
                 <a href="#about">~/about</a>
+                <a href="#ping">~/ping</a>
             </nav>
         </div>
     </header>
@@ -173,40 +179,22 @@
     <section class="todays-special" aria-labelledby="featured-title">
         <div class="special-container">
             <div style="text-align: center; margin-bottom: 2rem;">
-                <span class="special-badge">SECURITY · NETWORKS · DELIVERY</span>
-                <h2 class="section-title" id="featured-title" style="margin-bottom: 0.5rem;">Reliable Infrastructure, Thoughtfully Delivered</h2>
-                <p class="section-subtitle">A high-level view of the work: reduce operational risk while keeping essential services secure and dependable.</p>
+                <span class="resume-eyebrow">PROFESSIONAL PROFILE</span>
+                <h2 class="section-title" id="featured-title" style="margin: 0.5rem 0;">Network Security &amp; Technical Delivery</h2>
+                <p class="section-subtitle">Experience across network operations, security practices, and technology delivery.</p>
             </div>
 
-            <div class="special-content">
-                <div class="special-image">
-                    <img src="images/featured-lab-perimeter.svg" alt="Illustration of a protected network perimeter">
-                    <span class="special-tag">Professional Focus</span>
-                    <div class="stock-indicator">
-                        <div>Approach: <strong>Secure &amp; collaborative</strong></div>
-                        <div class="stock-bar"><div class="stock-fill" style="width: 85%;"></div></div>
-                    </div>
+            <div class="resume-overview">
+                <div class="resume-overview-image">
+                    <img src="images/featured-lab-perimeter.svg" alt="Illustration of a segmented network protected by security controls">
                 </div>
-
-                <div class="special-details">
-                    <h2>From operational needs to secure outcomes</h2>
-                    <div class="special-price-row">
-                        <span class="special-original-price">PLAN</span>
-                        <span class="special-price">Deliver</span>
-                        <span class="special-discount">Improve</span>
-                    </div>
-                    <p class="special-description">Experience spans security policy and access reviews, infrastructure change delivery, load-balancer operations, vulnerability remediation, and coordination across technical and business teams.</p>
-                    <div class="countdown-container">
-                        <div class="countdown-label">Areas of focus:</div>
-                        <div class="countdown">
-                            <div class="countdown-item"><span class="countdown-number">01</span><span class="countdown-label-text">Networks</span></div>
-                            <div class="countdown-item"><span class="countdown-number">02</span><span class="countdown-label-text">Security</span></div>
-                            <div class="countdown-item"><span class="countdown-number">03</span><span class="countdown-label-text">Automation</span></div>
-                            <div class="countdown-item"><span class="countdown-number">04</span><span class="countdown-label-text">Delivery</span></div>
-                        </div>
-                    </div>
-                    <div class="special-cta">
-                        <a href="#experience" class="btn-special" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;"><span>Explore Experience</span></a>
+                <div class="resume-overview-copy">
+                    <h3>Areas of work</h3>
+                    <p>Work includes coordinating infrastructure changes, reviewing security and access requirements, supporting load-balancing services, prioritizing vulnerability remediation, and creating repeatable automation. I work across technical and business teams to clarify requirements, understand risk, and document decisions.</p>
+                    <div class="resume-tags" aria-label="Professional focus areas">
+                        <span>Network operations</span>
+                        <span>Security &amp; access</span>
+                        <span>Automation &amp; delivery</span>
                     </div>
                 </div>
             </div>
@@ -237,8 +225,8 @@
 
     <section class="menu" id="projects">
         <div class="menu-container">
-            <h2 class="section-title">Selected Projects &amp; Initiatives</h2>
-            <p class="section-subtitle">Generalized summaries focused on approach and outcomes</p>
+            <h2 class="section-title">The Vault: My Projects &amp; Experiments 💻</h2>
+            <p class="section-subtitle">A collection of security, automation, and network engineering work</p>
             <div class="menu-grid">
                 <article class="menu-item">
                     <div class="menu-item-image">
@@ -294,32 +282,37 @@
     <section class="clean-slate" id="experience" aria-labelledby="experience-title">
         <div class="clean-slate-container">
             <div class="clean-slate-intro">
-                <span class="clean-slate-eyebrow">PROFESSIONAL EXPERIENCE</span>
-                <h2 class="section-title" id="experience-title">Network Operations &amp; Security Delivery</h2>
-                <p class="section-subtitle">A high-level summary of responsibilities, with organization and customer details intentionally omitted.</p>
+                <span class="clean-slate-eyebrow">FEATURED INITIATIVE · SANITIZED SUMMARY</span>
+                <h2 class="section-title" id="experience-title">Operation Clean Slate</h2>
+                <p class="section-subtitle">A structured effort to improve privileged-account hygiene and make secure credential practices easier to follow.</p>
             </div>
 
             <div class="clean-slate-grid">
                 <article class="clean-slate-card">
-                    <span class="clean-slate-step">PRODUCT · SECURITY · DELIVERY</span>
-                    <h3>Technical Product &amp; Security Operations</h3>
-                    <p>Coordinate infrastructure changes from request review through implementation and documentation, aligning teams on scope, risk, dependencies, and operational readiness.</p>
+                    <span class="clean-slate-step">01 / DISCOVER</span>
+                    <h3>Inventory &amp; classification</h3>
+                    <p>Organized account information by authentication type and operational purpose to clarify how identities are used and managed.</p>
                 </article>
                 <article class="clean-slate-card">
-                    <span class="clean-slate-step">NETWORKS · SUPPORT · RELIABILITY</span>
-                    <h3>Network Support &amp; Troubleshooting</h3>
-                    <p>Diagnose connectivity, authentication, VPN, wireless, and service issues; translate symptoms into clear findings, timely updates, and actionable resolutions.</p>
+                    <span class="clean-slate-step">02 / PRIORITIZE</span>
+                    <h3>Risk-focused review</h3>
+                    <p>Reviewed ownership, access, and credential-lifecycle practices, then organized follow-up work into clear remediation themes.</p>
                 </article>
                 <article class="clean-slate-card">
-                    <span class="clean-slate-step">AUTOMATION · IMPROVEMENT</span>
-                    <h3>Process &amp; Risk Reduction</h3>
-                    <p>Identify repetitive or error-prone tasks and shape them into documented, automatable workflows that improve consistency and reduce operational exposure.</p>
+                    <span class="clean-slate-step">03 / DOCUMENT</span>
+                    <h3>Practical credential guidance</h3>
+                    <p>Created concise onboarding and usage references to help teams follow consistent practices for managing credentials.</p>
                 </article>
             </div>
 
-            <div class="resume-focus">
-                <h3>How I work</h3>
-                <p>Bring technical depth and delivery discipline together: understand the problem, make risk visible, coordinate the right people, document decisions, and improve the process over time.</p>
+            <div class="clean-slate-outcome">
+                <h3>What this work demonstrates</h3>
+                <p>Methodical review, least-privilege thinking, remediation planning, and clear security documentation—while keeping operationally sensitive details out of public materials.</p>
+                <p class="clean-slate-sanitization">This public summary omits organization names, account identifiers, network details, and credentials.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="clean-slate.html" class="btn btn-primary" style="display: inline-block; margin-right: 1rem;">View Clean Slate Documentation</a>
+                    <a href="pam-systems.html" class="btn btn-secondary" style="display: inline-block;">PAM Systems Guides</a>
+                </div>
             </div>
         </div>
     </section>
@@ -342,39 +335,45 @@
         </div>
     </section>
 
-    <section class="newsletter" aria-labelledby="focus-title">
+    <section class="newsletter" id="ping" aria-labelledby="ping-title">
         <div class="newsletter-container">
             <div class="newsletter-content">
-                <div class="newsletter-icon" aria-hidden="true">🧭</div>
-                <h2 id="focus-title">Current Focus</h2>
-                <p>Growing into broader security ownership while building resilient infrastructure, useful automation, and clear delivery practices.</p>
+                <div class="newsletter-icon" aria-hidden="true">📡</div>
+                <h2 id="ping-title">Send a Ping!</h2>
+                <p>Want to discuss networking, security, or a technical project? Reach out directly.</p>
+                <a class="newsletter-submit" href="mailto:reenstech@gmail.com" style="display: inline-block; text-decoration: none;">Email Me</a>
                 <div class="newsletter-benefits">
-                    <div class="newsletter-benefit">Security portfolio ownership</div>
-                    <div class="newsletter-benefit">Reliable infrastructure</div>
-                    <div class="newsletter-benefit">Practical automation</div>
+                    <div class="newsletter-benefit">Network Engineering</div>
+                    <div class="newsletter-benefit">Cybersecurity</div>
+                    <div class="newsletter-benefit">Project Collaboration</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer>
+    <footer id="contact">
         <div class="footer-content">
             <div class="footer-grid">
                 <div class="footer-section">
-                    <h3>Professional Focus</h3>
-                    <p>Technical product delivery, network engineering, and security operations.</p>
+                    <h3>Reen's Tech Vault</h3>
+                    <p>Network engineering, cybersecurity, and technical projects.</p>
+                    <p>CCNA · Security+ studies</p>
                 </div>
                 <div class="footer-section">
-                    <h3>Core Themes</h3>
-                    <p>Secure access · Service reliability · Automation · Risk reduction</p>
+                    <h3>Direct Links</h3>
+                    <a href="mailto:reenstech@gmail.com">Email</a>
+                    <a href="https://github.com/reens-tech/portfolio" target="_blank" rel="noopener noreferrer">GitHub Repositories</a>
                 </div>
                 <div class="footer-section">
-                    <h3>Preview Notes</h3>
-                    <p>This concept page intentionally omits employer, customer, school, contact, and infrastructure identifiers.</p>
+                    <h3>Currently Exploring</h3>
+                    <p>Python Network Automation</p>
+                    <p>Cloud Security</p>
+                    <p>Infrastructure Hardening</p>
                 </div>
             </div>
             <div class="copyright">
-                <p>Home 2 · High-level résumé portfolio preview</p>
+                <p>© 2026 Reen's Tech Vault. Built with ♡ and packets.</p>
+                <p style="margin-top: 0.5rem;">Home 2 · High-level professional overview</p>
             </div>
         </div>
     </footer>
