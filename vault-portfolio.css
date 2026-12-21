@@ -40,7 +40,7 @@ html {
 
 body {
 	font-family: 'Nunito', sans-serif;
-	background: #C8B9F0;
+	background: #fff;
 	color: var(--text-dark);
 	min-height: 100vh;
 }
@@ -2090,7 +2090,14 @@ body .menu,
 body .about,
 body .clean-slate,
 body .newsletter {
-	background: #C8B9F0;
+	background: #fff;
+}
+
+body .todays-special::before,
+body .menu::before,
+body .newsletter::before,
+body .newsletter::after {
+	display: none;
 }
 
 body .about-content {
@@ -2134,7 +2141,7 @@ body .stock-bar {
 }
 
 body footer {
-	background: #AFAABD;
+	background: #fff;
 	color: #17131D;
 	border-top: 2px solid #17131D;
 }
@@ -2148,6 +2155,10 @@ body .copyright {
 
 body .footer-section a:hover {
 	color: #6D4C85;
+}
+
+body .copyright a {
+	color: #17131D !important;
 }
 
 body .content-card a {
