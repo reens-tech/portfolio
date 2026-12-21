@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project details for Guided Network Troubleshooting.">
+    <title>Guided Network Troubleshooting | Reen's Tech Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vault-portfolio.css">
+    <style>
+        .hero-wrapper, .hero { background: #FFF8F0 !important; background-color: #FFF8F0 !important; }
+        h1, h2, h3, .section-title, nav a, .btn { font-family: 'VT323', monospace !important; letter-spacing: 1px; }
+        h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
+        .section-title { font-size: 2.8rem !important; }
+        nav a { font-size: 1.4rem !important; }
+        .clean-slate-card h3, .clean-slate-outcome h3 { font-family: 'Fredoka', sans-serif !important; letter-spacing: normal; }
+        .project-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-wrapper">
+            <a href="index.html" class="logo" style="text-decoration: none; font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
+                <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="50" cy="45" r="35" fill="#FFB4A2"/><circle cx="38" cy="38" r="5" fill="#8DC4B2"/><circle cx="62" cy="38" r="5" fill="#8DC4B2"/>
+                    <path d="M35 55Q50 65 65 55" stroke="#8DC4B2" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="30" cy="35" r="8" fill="#FFD4C4"/><circle cx="70" cy="35" r="8" fill="#FFD4C4"/>
+                </svg>
+                reens-tech
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            <nav id="mainNav" aria-label="Primary navigation">
+                <a href="index.html">~/home</a><a href="home2.html">~/home2</a><a href="vault.html" class="active">~/vault</a>
+                <a href="clean-slate.html">~/clean-slate</a><a href="pam-systems.html">~/credentials</a><a href="gadgets.html">~/gadgets</a>
+                <a href="index.html#about">~/certs</a><a href="index.html#contact">~/ping</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="clean-slate">
+            <div class="clean-slate-container">
+                <div class="clean-slate-intro">
+                    <span class="clean-slate-eyebrow">SERVICE RELIABILITY · PROJECT DETAILS</span>
+                    <h1 class="section-title">Guided Network Troubleshooting</h1>
+                    <p class="section-subtitle">An assistant concept for turning common connectivity symptoms and service-health signals into structured troubleshooting steps.</p>
+                </div>
+                <div class="clean-slate-grid">
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">THE GOAL</span>
+                        <h3>Make the first checks clearer</h3>
+                        <p>When a service is unavailable, a structured starting point can help organize observations and guide a more consistent investigation.</p>
+                    </article>
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">THE APPROACH</span>
+                        <h3>Turn symptoms into a sequence</h3>
+                        <p>The concept takes a reported connectivity issue and relevant service-health observations, then presents ordered checks and useful next steps.</p>
+                    </article>
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">DESIGN PRINCIPLE</span>
+                        <h3>Keep people in control</h3>
+                        <p>Guidance should explain why a check is useful, avoid making changes automatically, and leave diagnosis and remediation decisions with the operator.</p>
+                    </article>
+                </div>
+                <div class="clean-slate-outcome">
+                    <h3>What it demonstrates</h3>
+                    <p>Breaking down ambiguous technical problems, communicating troubleshooting steps clearly, and designing automation as decision support rather than a replacement for judgment.</p>
+                    <div class="project-actions">
+                        <a href="vault.html" class="btn btn-primary">← Back to The Vault</a>
+                        <a href="vault-vulnerability-insights.html" class="btn btn-secondary">First Project →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="vault-portfolio.js"></script>
+</body>
+</html>

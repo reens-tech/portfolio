@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Reen's network, security, and automation project work.">
+    <title>The Vault | Reen's Tech Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vault-portfolio.css">
+    <style>
+        .hero-wrapper, .hero { background: #FFF8F0 !important; background-color: #FFF8F0 !important; }
+        h1, h2, h3, .section-title, nav a, .btn { font-family: 'VT323', monospace !important; letter-spacing: 1px; }
+        h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
+        .section-title { font-size: 2.8rem !important; }
+        nav a { font-size: 1.4rem !important; }
+        .clean-slate-card h3 { font-family: 'Fredoka', sans-serif !important; letter-spacing: normal; }
+        .project-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+        .project-tags span { padding: 0.4rem 0.7rem; border: 1px solid rgba(74, 124, 143, 0.25); border-radius: 999px; background: rgba(74, 124, 143, 0.12); color: #3D6B7F; font-size: 0.85rem; font-weight: 700; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-wrapper">
+            <a href="index.html" class="logo" style="text-decoration: none; font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
+                <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="50" cy="45" r="35" fill="#FFB4A2"/>
+                    <circle cx="38" cy="38" r="5" fill="#8DC4B2"/>
+                    <circle cx="62" cy="38" r="5" fill="#8DC4B2"/>
+                    <path d="M35 55Q50 65 65 55" stroke="#8DC4B2" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <circle cx="30" cy="35" r="8" fill="#FFD4C4"/>
+                    <circle cx="70" cy="35" r="8" fill="#FFD4C4"/>
+                </svg>
+                reens-tech
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <nav id="mainNav" aria-label="Primary navigation">
+                <a href="index.html">~/home</a>
+                <a href="home2.html">~/home2</a>
+                <a href="vault.html" class="active">~/vault</a>
+                <a href="clean-slate.html">~/clean-slate</a>
+                <a href="pam-systems.html">~/credentials</a>
+                <a href="gadgets.html">~/gadgets</a>
+                <a href="index.html#about">~/certs</a>
+                <a href="index.html#contact">~/ping</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="clean-slate">
+            <div class="clean-slate-container">
+                <div class="clean-slate-intro">
+                    <span class="clean-slate-eyebrow">PROJECTS · EXPERIMENTS · LEARNING</span>
+                    <h1 class="section-title">The Vault: My Projects &amp; Experiments 💻</h1>
+                    <p class="section-subtitle">A closer look at projects across security analysis, credential workflows, and network service reliability. Choose a project to explore its goals and approach.</p>
+                </div>
+
+                <div class="clean-slate-grid">
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">SECURITY ANALYTICS</span>
+                        <h3>Vulnerability Insights Dashboard</h3>
+                        <p>A lightweight lab project for organizing public vulnerability information and turning it into clearer risk-prioritization and remediation summaries.</p>
+                        <div class="project-tags"><span>Risk prioritization</span><span>Automation</span></div>
+                        <a href="vault-vulnerability-insights.html" class="btn btn-primary">View Project Details</a>
+                    </article>
+
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">ACCESS GOVERNANCE</span>
+                        <h3>Credential Lifecycle Workflows</h3>
+                        <p>A set of repeatable workflow concepts for credential rotation and verification, with attention to least privilege and secure handling.</p>
+                        <div class="project-tags"><span>Secure operations</span><span>Documentation</span></div>
+                        <a href="vault-credential-workflows.html" class="btn btn-primary">View Project Details</a>
+                    </article>
+
+                    <article class="clean-slate-card">
+                        <span class="clean-slate-step">SERVICE RELIABILITY</span>
+                        <h3>Guided Network Troubleshooting</h3>
+                        <p>An assistant concept that turns common connectivity symptoms and service-health signals into structured troubleshooting steps.</p>
+                        <div class="project-tags"><span>Problem solving</span><span>Service health</span></div>
+                        <a href="vault-guided-troubleshooting.html" class="btn btn-primary">View Project Details</a>
+                    </article>
+                </div>
+
+                <div class="clean-slate-outcome">
+                    <h3>More than a list of tools</h3>
+                    <p>These projects focus on practical problem-solving: make information easier to use, reduce avoidable risk, and help people follow clear, repeatable processes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="vault-portfolio.js"></script>
+</body>
+</html>
