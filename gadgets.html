@@ -10,15 +10,90 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="vault-portfolio.css">
     <style>
-        h1, h2, h3, .btn {
-            font-family: 'VT323', monospace;
+        .hero-wrapper, .hero {
+            background: #FFF8F0 !important;
+            background-color: #FFF8F0 !important;
+        }
+
+        h1, h2, h3, .section-title, nav a, .btn {
+            font-family: 'VT323', monospace !important;
             letter-spacing: 1px;
         }
 
-        .gadgets-main {
-            max-width: 1200px;
+        h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
+        .section-title { font-size: 2.8rem !important; }
+        nav a { font-size: 1.4rem !important; }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            line-height: 1.6;
+            max-width: 700px;
             margin: 0 auto;
-            padding: 2.5rem 5% 5rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .pam-card {
+            background: rgba(255, 255, 255, 0.7);
+            border: 2px solid var(--mint-fresh);
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pam-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--aqua), var(--mint-fresh));
+        }
+
+        .pam-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(90, 74, 106, 0.2);
+            border-color: var(--aqua);
+        }
+
+        .pam-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .pam-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+
+        .pam-card .description {
+            color: var(--text-medium);
+            line-height: 1.6;
+            font-size: 0.95rem;
         }
 
         .back-button {
@@ -36,88 +111,6 @@
         .back-button:hover {
             transform: translateX(-5px);
             box-shadow: 0 5px 15px rgba(255, 180, 162, 0.3);
-        }
-
-        .page-header {
-            text-align: center;
-            margin-bottom: 3rem;
-            padding: 1.5rem 0;
-        }
-
-        .page-header h1 {
-            font-size: 3rem;
-            color: var(--text-dark);
-            margin-bottom: 0.75rem;
-        }
-
-        .page-header p {
-            max-width: 700px;
-            margin: 0 auto;
-            color: var(--text-medium);
-            line-height: 1.7;
-        }
-
-        .gadgets-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 1.5rem;
-        }
-
-        .gadget-card {
-            background: rgba(255, 255, 255, 0.78);
-            border: 2px solid var(--mint-fresh);
-            border-radius: 20px;
-            padding: 2rem;
-            box-shadow: 0 12px 32px rgba(90, 74, 106, 0.1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .gadget-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 5px;
-            background: linear-gradient(90deg, var(--aqua), var(--mint-fresh), var(--lavender));
-        }
-
-        .gadget-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 3.5rem;
-            height: 3.5rem;
-            margin-bottom: 1rem;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--mint-light), var(--lavender-light));
-            font-size: 1.8rem;
-        }
-
-        .gadget-card h2 {
-            color: var(--text-dark);
-            font-size: 1.8rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .gadget-card p {
-            color: var(--text-medium);
-            line-height: 1.75;
-        }
-
-        @media (max-width: 760px) {
-            .gadgets-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .gadgets-main {
-                padding-inline: 1.25rem;
-            }
-
-            .page-header h1 {
-                font-size: 2.5rem;
-            }
         }
     </style>
 </head>
@@ -145,43 +138,44 @@
                 <a href="index.html#menu">~/vault</a>
                 <a href="clean-slate.html">~/clean-slate</a>
                 <a href="pam-systems.html">~/credentials</a>
+                <a href="gadgets.html" class="active">~/gadgets</a>
                 <a href="index.html#about">~/certs</a>
                 <a href="index.html#contact">~/ping</a>
             </nav>
         </div>
     </header>
 
-    <main class="gadgets-main">
+    <main class="hero-wrapper">
         <a href="index.html" class="back-button">← Back to Home</a>
 
         <div class="page-header">
-            <h1>Gadgets</h1>
+            <h1>🔧 Gadgets</h1>
             <p>A small collection of portable devices and tools used for tinkering, labs, security testing, and learning.</p>
         </div>
 
-        <div class="gadgets-grid">
-            <article class="gadget-card">
-                <span class="gadget-icon" aria-hidden="true">🍓</span>
-                <h2>Raspberry Pi 4B</h2>
-                <p>A compact single-board computer that can serve as a lab server, network utility, VPN node, Pi-hole, small application host, or educational programming platform.</p>
+        <div class="content-grid">
+            <article class="pam-card">
+                <div class="pam-icon" aria-hidden="true">🍓</div>
+                <h3>Raspberry Pi 4B</h3>
+                <div class="description">A compact single-board computer that can serve as a lab server, network utility, VPN node, Pi-hole, small application host, or educational programming platform.</div>
             </article>
 
-            <article class="gadget-card">
-                <span class="gadget-icon" aria-hidden="true">📡</span>
-                <h2>Flipper Zero</h2>
-                <p>A portable multi-tool for exploring radio protocols, RFID/NFC, infrared, GPIO, and other hardware interfaces in controlled lab environments and authorized testing scenarios.</p>
+            <article class="pam-card">
+                <div class="pam-icon" aria-hidden="true">📡</div>
+                <h3>Flipper Zero</h3>
+                <div class="description">A portable multi-tool for exploring radio protocols, RFID/NFC, infrared, GPIO, and other hardware interfaces in controlled lab environments and authorized testing scenarios.</div>
             </article>
 
-            <article class="gadget-card">
-                <span class="gadget-icon" aria-hidden="true">🔐</span>
-                <h2>Tails OS USB</h2>
-                <p>A bootable USB-based privacy and anonymity system that runs from live memory, routes internet traffic through Tor, and leaves no activity behind on the computer when used with best practices.</p>
+            <article class="pam-card">
+                <div class="pam-icon" aria-hidden="true">🔐</div>
+                <h3>Tails OS USB</h3>
+                <div class="description">A bootable USB-based privacy and anonymity system that runs from live memory, routes internet traffic through Tor, and leaves no activity behind on the computer when used with best practices.</div>
             </article>
 
-            <article class="gadget-card">
-                <span class="gadget-icon" aria-hidden="true">⚡</span>
-                <h2>M5StickC Plus2</h2>
-                <p>A compact ESP32 wearable development device with a display, buttons, sensors, Wi-Fi and Bluetooth, designed for prototyping portable projects and experimenting with embedded systems.</p>
+            <article class="pam-card">
+                <div class="pam-icon" aria-hidden="true">⚡</div>
+                <h3>M5StickC Plus2</h3>
+                <div class="description">A compact ESP32 wearable development device with a display, buttons, sensors, Wi-Fi and Bluetooth, designed for prototyping portable projects and experimenting with embedded systems.</div>
             </article>
         </div>
     </main>
