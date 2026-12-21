@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Gadgets | Reen's Tech Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vault-portfolio.css">
+    <style>
+        h1, h2, h3, .btn {
+            font-family: 'VT323', monospace;
+            letter-spacing: 1px;
+        }
+
+        .gadgets-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2.5rem 5% 5rem;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 2rem;
+            background: linear-gradient(135deg, var(--peach), var(--peach-light));
+            color: white;
+            padding: 0.8rem 1.6rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(255, 180, 162, 0.3);
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 1.5rem 0;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        .page-header p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--text-medium);
+            line-height: 1.7;
+        }
+
+        .gadgets-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gadget-card {
+            background: rgba(255, 255, 255, 0.78);
+            border: 2px solid var(--mint-fresh);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 12px 32px rgba(90, 74, 106, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gadget-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--aqua), var(--mint-fresh), var(--lavender));
+        }
+
+        .gadget-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 3.5rem;
+            height: 3.5rem;
+            margin-bottom: 1rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--mint-light), var(--lavender-light));
+            font-size: 1.8rem;
+        }
+
+        .gadget-card h2 {
+            color: var(--text-dark);
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .gadget-card p {
+            color: var(--text-medium);
+            line-height: 1.75;
+        }
+
+        @media (max-width: 760px) {
+            .gadgets-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gadgets-main {
+                padding-inline: 1.25rem;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-wrapper">
+            <a href="index.html" class="logo" style="text-decoration: none; font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
+                <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="45" r="35" fill="#FFB4A2"/>
+                    <circle cx="38" cy="38" r="5" fill="#8DC4B2"/>
+                    <circle cx="62" cy="38" r="5" fill="#8DC4B2"/>
+                    <path d="M35 55Q50 65 65 55" stroke="#8DC4B2" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <circle cx="30" cy="35" r="8" fill="#FFD4C4"/>
+                    <circle cx="70" cy="35" r="8" fill="#FFD4C4"/>
+                </svg>
+                reens-tech
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="mainNav" aria-label="Primary navigation">
+                <a href="index.html">~/home</a>
+                <a href="index.html#menu">~/vault</a>
+                <a href="clean-slate.html">~/clean-slate</a>
+                <a href="pam-systems.html">~/credentials</a>
+                <a href="index.html#about">~/certs</a>
+                <a href="index.html#contact">~/ping</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="gadgets-main">
+        <a href="index.html" class="back-button">← Back to Home</a>
+
+        <div class="page-header">
+            <h1>Gadgets</h1>
+            <p>A small collection of portable devices and tools used for tinkering, labs, security testing, and learning.</p>
+        </div>
+
+        <div class="gadgets-grid">
+            <article class="gadget-card">
+                <span class="gadget-icon" aria-hidden="true">🍓</span>
+                <h2>Raspberry Pi 4B</h2>
+                <p>A compact single-board computer that can serve as a lab server, network utility, VPN node, Pi-hole, small application host, or educational programming platform.</p>
+            </article>
+
+            <article class="gadget-card">
+                <span class="gadget-icon" aria-hidden="true">📡</span>
+                <h2>Flipper Zero</h2>
+                <p>A portable multi-tool for exploring radio protocols, RFID/NFC, infrared, GPIO, and other hardware interfaces in controlled lab environments and authorized testing scenarios.</p>
+            </article>
+
+            <article class="gadget-card">
+                <span class="gadget-icon" aria-hidden="true">🔐</span>
+                <h2>Tails OS USB</h2>
+                <p>A bootable USB-based privacy and anonymity system that runs from live memory, routes internet traffic through Tor, and leaves no activity behind on the computer when used with best practices.</p>
+            </article>
+
+            <article class="gadget-card">
+                <span class="gadget-icon" aria-hidden="true">⚡</span>
+                <h2>M5StickC Plus2</h2>
+                <p>A compact ESP32 wearable development device with a display, buttons, sensors, Wi-Fi and Bluetooth, designed for prototyping portable projects and experimenting with embedded systems.</p>
+            </article>
+        </div>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function () {
+                const nav = document.getElementById('mainNav');
+                const toggle = document.querySelector('.menu-toggle');
+                nav.classList.remove('active');
+                toggle.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
