@@ -19,10 +19,8 @@
     <link rel="stylesheet" href="vault-portfolio.css">
     <style>
         /* Override blue hero background to match the warm cream/pastel About section */
-        .hero-wrapper, .hero {
-            background: #FFF8F0 !important;
-            background-color: #FFF8F0 !important;
-        }
+        .hero-wrapper { background: transparent !important; background-color: transparent !important; }
+        .hero { background: #FFF9FF !important; background-color: #FFF9FF !important; }
         /* Retro terminal typography across headings and nav */
         h1, h2, h3, .section-title, nav a, .btn {
             font-family: 'VT323', monospace !important;
@@ -94,13 +92,6 @@
                     <a href="#about" class="btn btn-secondary">My Credentials</a>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="hero-image-container">
-                    <img class="hero-illustration active" src="images/hero-network.svg" alt="Stylized network topology with connected routers">
-                    <img class="hero-illustration" src="images/hero-security.svg" alt="Stylized cybersecurity shield protecting a network">
-                    <img class="hero-illustration" src="images/hero-cloud.svg" alt="Stylized secure cloud and connected devices">
-                </div>
-            </div>
         </section>
     </div>
 
@@ -114,18 +105,16 @@
             </div>
             
             <div class="special-content">
-                <div class="special-image">
-                    <img src="images/featured-lab-perimeter.svg" alt="Illustration of a firewall and connected home lab network">
-                    <span class="special-tag">🛡️ Flagship Lab</span>
-                    <div class="stock-indicator">
-                        <div>⚡ Status: <strong>Active & Documented</strong></div>
-                        <div class="stock-bar">
-                            <div class="stock-fill" style="width: 100%;"></div>
+                <div class="special-details">
+                    <div class="special-meta">
+                        <span class="special-tag">🛡️ Flagship Lab</span>
+                        <div class="stock-indicator">
+                            <div>⚡ Status: <strong>Active & Documented</strong></div>
+                            <div class="stock-bar">
+                                <div class="stock-fill" style="width: 100%;"></div>
+                            </div>
                         </div>
                     </div>
-                </div>
-
-                <div class="special-details">
                     <h2>Artifact 00 - Enterprise Firewall Mesh</h2>
                     
                     <div class="special-price-row">
@@ -209,12 +198,8 @@
                 
                 <!-- Artifact 1 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-bgp.svg" alt="Diagram-style illustration of a dual-provider BGP network">
-                        <div class="menu-item-overlay"></div>
-                        <span class="menu-item-badge">⭐ CCNA Lab</span>
-                    </div>
                     <div class="menu-item-content">
+                        <span class="menu-item-badge">⭐ CCNA Lab</span>
                         <div class="menu-item-header">
                             <h3>Artifact 1: BGP Multi-Homing Topology</h3>
                             <span class="menu-item-price">Lab 01</span>
@@ -230,12 +215,8 @@
 
                 <!-- Artifact 2 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-vlan.svg" alt="Illustration of segmented networks protected by a firewall">
-                        <div class="menu-item-overlay"></div>
-                        <span class="menu-item-badge">🔥 Security+</span>
-                    </div>
                     <div class="menu-item-content">
+                        <span class="menu-item-badge">🔥 Security+</span>
                         <div class="menu-item-header">
                             <h3>Artifact 2: Zero-Trust VLAN Segmentation</h3>
                             <span class="menu-item-price">Lab 02</span>
@@ -251,10 +232,6 @@
 
                 <!-- Artifact 3 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-vpn.svg" alt="Illustration of two private networks connected through an encrypted tunnel">
-                        <div class="menu-item-overlay"></div>
-                    </div>
                     <div class="menu-item-content">
                         <div class="menu-item-header">
                             <h3>Artifact 3: Encrypted Site-to-Site IPsec VPN</h3>
@@ -271,10 +248,6 @@
 
                 <!-- Artifact 4 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-packet-analysis.svg" alt="Illustration of a packet capture and traffic analysis dashboard">
-                        <div class="menu-item-overlay"></div>
-                    </div>
                     <div class="menu-item-content">
                         <div class="menu-item-header">
                             <h3>Artifact 4: Wireshark Packet Forensics</h3>
@@ -291,12 +264,8 @@
 
                 <!-- Artifact 5 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-siem.svg" alt="Illustration of a security monitoring and alert dashboard">
-                        <div class="menu-item-overlay"></div>
-                        <span class="menu-item-badge">💝 SIEM</span>
-                    </div>
                     <div class="menu-item-content">
+                        <span class="menu-item-badge">💝 SIEM</span>
                         <div class="menu-item-header">
                             <h3>Artifact 5: Suricata IDS & Log Pipeline</h3>
                             <span class="menu-item-price">Lab 05</span>
@@ -312,12 +281,8 @@
 
                 <!-- Artifact 6 -->
                 <div class="menu-item">
-                    <div class="menu-item-image">
-                        <img src="images/artifact-routing.svg" alt="Illustration of a redundant campus routing topology">
-                        <div class="menu-item-overlay"></div>
-                        <span class="menu-item-badge">🚀 Switching</span>
-                    </div>
                     <div class="menu-item-content">
+                        <span class="menu-item-badge">🚀 Switching</span>
                         <div class="menu-item-header">
                             <h3>Artifact 6: OSPF Multi-Area & HSRP</h3>
                             <span class="menu-item-price">Lab 06</span>
@@ -391,9 +356,6 @@
                 <p>• <strong>CCNA 200-301 Certification:</strong> Routing, switching, subnetting, VLANs, and network fundamentals.</p>
                 <p>• <strong>CompTIA Security+ Certification:</strong> Security best practices, threat detection, cryptography, and identity management.</p>
                 <a href="#contact" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Connect With Me</a>
-            </div>
-            <div class="about-image">
-                <img src="images/about-tech.svg" alt="Illustration of a laptop, network nodes, and a cybersecurity shield">
             </div>
         </div>
     </section>

@@ -104,22 +104,3 @@ function updateCountdown() {
 // Update countdown every second
 setInterval(updateCountdown, 1000);
 updateCountdown();
-
-// Hero Graphics Rotation
-let currentGraphic = 0;
-const graphics = document.querySelectorAll('.hero-illustration');
-const totalGraphics = graphics.length;
-
-function rotateGraphics() {
-   // Fade out current
-   graphics[currentGraphic].classList.remove('active');
-
-   // Move to next graphic
-   currentGraphic = (currentGraphic + 1) % totalGraphics;
-
-   // Fade in next
-   graphics[currentGraphic].classList.add('active');
-}
-
-// Rotate every 3 seconds
-setInterval(rotateGraphics, 3000);
