@@ -1,6 +1,6 @@
 # Reen's Tech Vault
 
-A personal portfolio for network engineering, cybersecurity, and hands-on lab work. The single-page site uses a pastel, retro-terminal design and is hosted with GitHub Pages.
+A personal portfolio for network engineering, cybersecurity, and hands-on lab work. The site uses a pastel, retro-terminal design.
 
 ## Portfolio sections
 
@@ -23,7 +23,8 @@ The public portfolio intentionally excludes organization names, device and accou
 ## Certifications
 
 - **Cisco Certified Network Associate (CCNA 200-301)**
-- **CompTIA Security+ (SY0-701)**
+- **SAFe Agilist**
+- **CompTIA Security+** — studies in progress
 
 ## Technical focus
 
@@ -35,8 +36,8 @@ The public portfolio intentionally excludes organization names, device and accou
 
 - `index.html` — page content and navigation.
 - `vault-portfolio.css` — layout, theme, and responsive styles.
-- `vault-portfolio.js` — mobile navigation, active-section state, and page interactions.
-- `images/` — original tech-themed SVG illustrations used by the rotating hero, featured lab, credentials section, and artifact cards.
+- `vault-portfolio.js` — shared mobile navigation and page interactions.
+- `images/` — original tech-themed SVG illustrations.
 
 ## Design credit
 

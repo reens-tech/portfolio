@@ -1,38 +1,88 @@
 <!DOCTYPE html>
-<!--
-
-    Tooplate 2168 Sweet Bakery
-
-    https://www.tooplate.com/view/2168-sweet-bakery
-
-    Free HTML CSS Template
-
--->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reen's Tech Vault - Network Engineering & Cybersecurity</title>
+    <meta name="description" content="Network engineering, security operations, automation, and technical delivery experience.">
+    <title>Home | Reen's Tech Vault</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="vault-portfolio.css">
     <style>
-        /* Override blue hero background to match the warm cream/pastel About section */
         .hero-wrapper { background: #C8B9F0 !important; background-color: #C8B9F0 !important; }
         .hero { background: #FFF9FF !important; background-color: #FFF9FF !important; }
-        /* Retro terminal typography across headings and nav */
+
         h1, h2, h3, .section-title, nav a, .btn {
             font-family: 'VT323', monospace !important;
             letter-spacing: 1px;
         }
+
         h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
         .section-title { font-size: 2.8rem !important; }
         nav a { font-size: 1.4rem !important; }
+
+        .resume-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+        }
+
+        .resume-tags span {
+            padding: 0.55rem 1rem;
+            border: 1px solid rgba(74, 124, 143, 0.2);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.75);
+            color: var(--text-medium);
+            font-size: 0.9rem;
+        }
+
+        .feature-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .resume-eyebrow {
+            display: inline-block;
+            color: #17131D;
+            font-family: 'VT323', monospace;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+        }
+
+        .resume-overview {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0;
+            align-items: center;
+            padding: 2.5rem;
+        }
+
+        .resume-overview-copy h3 {
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            font-family: 'VT323', monospace !important;
+            font-size: 1.7rem;
+            letter-spacing: 1px;
+        }
+
+        .resume-overview-copy p {
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+
+        .resume-overview-copy .resume-tags {
+            justify-content: flex-start;
+        }
+
     </style>
 </head>
 <body>
-    <!-- Floating decorative elements -->
     <div class="float-decoration sparkle sparkle-1">
         <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M20 0L22.5 17.5L40 20L22.5 22.5L20 40L17.5 22.5L0 20L17.5 17.5L20 0Z" fill="#FFB4A2" opacity="0.6"/>
@@ -43,13 +93,7 @@
             <path d="M15 0L17 13L30 15L17 17L15 30L13 17L0 15L13 13L15 0Z" fill="#D4C5F9" opacity="0.6"/>
         </svg>
     </div>
-    <div class="float-decoration sparkle sparkle-3">
-        <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M17.5 0L19.5 15.5L35 17.5L19.5 19.5L17.5 35L15.5 19.5L0 17.5L15.5 15.5L17.5 0Z" fill="#B8E6D5" opacity="0.6"/>
-        </svg>
-    </div>
 
-    <!-- Header -->
     <header>
         <div class="header-wrapper">
             <div class="logo" style="font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
@@ -69,284 +113,164 @@
                 <span></span>
             </div>
             <nav id="mainNav">
-                <a href="#home" class="active">~/home</a>
-                <a href="home2.html">~/home2</a>
+                <a href="index.html" class="active">~/home</a>
                 <a href="vault.html">~/vault</a>
                 <a href="clean-slate.html">~/clean-slate</a>
                 <a href="pam-systems.html">~/credentials</a>
                 <a href="gadgets.html">~/gadgets</a>
-                <a href="#about">~/certs</a>
-                <a href="#contact">~/ping</a>
+                <a href="#about">~/about</a>
+                <a href="#ping">~/ping</a>
             </nav>
         </div>
     </header>
 
-    <!-- 1. Hero Section -->
     <div class="hero-wrapper">
         <section class="hero" id="home">
             <div class="hero-content">
                 <h1>Welcome to Reen's Tech Vault 🛡️</h1>
-                <p>Hey! I'm Reen, a network and security enthusiast. This is my personal playground for learning networking, building secure systems, and experimenting with real-world infrastructure challenges.</p>
+                <p>Hi, I'm Reen! I'm a network and security professional who enjoys making technology more secure, reliable, and easier to work with. I bring teams together through clear planning, thoughtful risk management, and practical automation.</p>
                 <div class="hero-buttons">
-                    <a href="vault.html" class="btn btn-primary">Open The Vault</a>
-                    <a href="#about" class="btn btn-secondary">My Credentials</a>
+                    <a href="#experience" class="btn btn-primary">Professional Experience</a>
+                    <a href="#skills" class="btn btn-secondary">Technical Skills</a>
+                </div>
+                <div class="resume-tags" aria-label="Professional focus areas">
+                    <span>Network Engineering</span>
+                    <span>Security Operations</span>
+                    <span>Technical Product Delivery</span>
                 </div>
             </div>
         </section>
     </div>
 
-    <!-- 2. Featured Lab Build Section -->
-    <section class="todays-special">
+    <section class="todays-special" aria-labelledby="featured-title">
         <div class="special-container">
-            <div style="text-align: center;">
-                <span class="special-badge">⚡ PINNED LAB BUILD ⚡</span>
-                <h2 class="section-title" style="margin-bottom: 0.5rem;">Zero-Trust Home Lab Perimeter</h2>
-                <p class="section-subtitle">My flagship multi-VLAN firewall and intrusion detection sandbox 🎯</p>
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <span class="resume-eyebrow">PROFESSIONAL PROFILE</span>
+                <h2 class="section-title" id="featured-title" style="margin: 0.5rem 0;">Network Security &amp; Technical Delivery</h2>
+                <p class="section-subtitle">Experience across network operations, security practices, and technology delivery.</p>
             </div>
-            
-            <div class="special-content">
-                <div class="special-details">
-                    <div class="special-meta">
-                        <span class="special-tag">🛡️ Flagship Lab</span>
-                        <div class="stock-indicator">
-                            <div>⚡ Status: <strong>Active & Documented</strong></div>
-                            <div class="stock-bar">
-                                <div class="stock-fill" style="width: 100%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <h2>Artifact 00 - Enterprise Firewall Mesh</h2>
-                    
-                    <div class="special-price-row">
-                        <span class="special-original-price">802.1Q</span>
-                        <span class="special-price">pfSense + Suricata</span>
-                        <span class="special-discount">Verified</span>
-                    </div>
 
-                    <p class="special-description">
-                        A segmented virtualized lab network built to simulate enterprise perimeter defense. Features isolated VLANs for management, DMZ, and IoT traffic, stateful firewall rules, deep packet inspection (DPI), and centralized SIEM log forwarding.
-                    </p>
-
-                    <div class="countdown-container">
-                        <div class="countdown-label">⏰ Lab Telemetry & Architecture Specs:</div>
-                        <div class="countdown">
-                            <div class="countdown-item">
-                                <span class="countdown-number" id="days">06</span>
-                                <span class="countdown-label-text">VLANs</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="countdown-number" id="hours">24</span>
-                                <span class="countdown-label-text">ACLs</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="countdown-number" id="minutes">03</span>
-                                <span class="countdown-label-text">Subnets</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="countdown-number" id="seconds">01</span>
-                                <span class="countdown-label-text">SIEM Node</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="special-cta">
-                        <a href="vault.html" class="btn-special" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;"><span>🔒 Explore Project Details</span></a>
+            <div class="resume-overview">
+                <div class="resume-overview-copy">
+                    <h3>Areas of work</h3>
+                    <p>Work includes coordinating infrastructure changes, reviewing security and access requirements, supporting load-balancing services, prioritizing vulnerability remediation, and creating repeatable automation. I work across technical and business teams to clarify requirements, understand risk, and document decisions.</p>
+                    <div class="resume-tags" aria-label="Professional focus areas">
+                        <span>Network operations</span>
+                        <span>Security &amp; access</span>
+                        <span>Automation &amp; delivery</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. Core Skills Section -->
-    <section class="features">
-        <h2 class="section-title">What I'm Learning 🌱</h2>
-        <p class="section-subtitle">Topics I focus on in my homelab and personal projects</p>
+    <section class="features" id="skills">
+        <h2 class="section-title">Core Skills</h2>
+        <p class="section-subtitle">A broad toolkit for networks, security, and dependable delivery</p>
         <div class="features-grid">
-            <div class="feature-card">
-                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="40" fill="#FFD4C4"/>
-                    <path d="M30 45L45 60L70 35" stroke="#8DC4B2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <h3>Routing & Switching</h3>
-                <p>OSPF, EIGRP, BGP multi-homing, Spanning Tree, EtherChannel, and inter-VLAN routing. Building redundant networks from the ground up.</p>
-            </div>
-            <div class="feature-card">
-                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M50 20L60 45H80L65 58L72 83L50 68L28 83L35 58L20 45H40L50 20Z" fill="#FFB8D2"/>
-                </svg>
-                <h3>Network Security & SOC</h3>
-                <p>Network packet analysis, detecting suspicious traffic, threat hunting, and responding to security alerts.</p>
-            </div>
-            <div class="feature-card">
-                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="35" cy="40" r="20" fill="#B8E6D5"/>
-                    <circle cx="65" cy="40" r="20" fill="#D4C5F9"/>
-                    <circle cx="50" cy="60" r="20" fill="#FFB4A2"/>
-                </svg>
-                <h3>Zero-Trust & Tunneling</h3>
-                <p>Encrypted VPN tunnels, limiting what users can access (principle of least privilege), and protecting data in transit.</p>
-            </div>
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🌐</div>
+                <h3>Network Engineering</h3>
+                <p>Routing, switching, segmentation, VPNs, service-provider concepts, redundancy, and practical troubleshooting across complex environments.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🛡️</div>
+                <h3>Security Operations</h3>
+                <p>Firewall policy, access governance, load balancing, vulnerability remediation, secure configuration, and credential lifecycle practices.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">⚙️</div>
+                <h3>Automation &amp; Delivery</h3>
+                <p>Python-based tooling, configuration automation, API workflows, Agile planning, clear documentation, and cross-team coordination.</p>
+            </article>
         </div>
     </section>
 
-    <!-- 4. Vault / Portfolio Artifacts Section -->
-    <section class="menu" id="menu">
+    <section class="menu" id="projects">
         <div class="menu-container">
-        <h2 class="section-title">The Vault: My Projects & Experiments 💻</h2>
-        <p class="section-subtitle">A collection of my networking labs and security builds</p>
+            <h2 class="section-title">The Vault: My Projects &amp; Experiments 💻</h2>
+            <p class="section-subtitle">A collection of security, automation, and network engineering work</p>
             <div class="menu-grid">
-                
-                <!-- Artifact 1 -->
-                <div class="menu-item">
+                <article class="menu-item">
                     <div class="menu-item-content">
-                        <span class="menu-item-badge">⭐ CCNA Lab</span>
+                        <span class="menu-item-badge">Security Analytics</span>
                         <div class="menu-item-header">
-                            <h3>Artifact 1: BGP Multi-Homing Topology</h3>
-                            <span class="menu-item-price">Lab 01</span>
+                            <h3>Vulnerability Insights Dashboard</h3>
+                            <span class="menu-item-price">Project</span>
                         </div>
-                        <p>Dual-ISP redundant border gateway protocol lab demonstrating automatic route failover, AS-path prepending, and load balancing.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">🌐 BGP</span>
-                            <span class="tag">⚡ Failover</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                        <p>Built a lightweight tool to organize public vulnerability information, support risk-based prioritization, and produce remediation summaries for a lab environment.</p>
+                        <div class="menu-item-tags"><span class="tag">Risk prioritization</span><span class="tag">Automation</span></div>
+                        <a href="vault-vulnerability-insights.html" class="btn btn-secondary" style="display: inline-block; margin-top: 1rem;">Explore Project</a>
                     </div>
-                </div>
+                </article>
 
-                <!-- Artifact 2 -->
-                <div class="menu-item">
+                <article class="menu-item">
                     <div class="menu-item-content">
-                        <span class="menu-item-badge">🔥 Security+</span>
+                        <span class="menu-item-badge">Access Governance</span>
                         <div class="menu-item-header">
-                            <h3>Artifact 2: Zero-Trust VLAN Segmentation</h3>
-                            <span class="menu-item-price">Lab 02</span>
+                            <h3>Credential Lifecycle Workflows</h3>
+                            <span class="menu-item-price">Initiative</span>
                         </div>
-                        <p>Granular firewall policy matrix isolating untrusted devices from core servers to prevent lateral movement across subnets.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">🔒 Zero-Trust</span>
-                            <span class="tag">🧱 ACLs</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                        <p>Outlined repeatable processes for credential rotation and verification, emphasizing least privilege, secure transport, and clear operational guidance.</p>
+                        <div class="menu-item-tags"><span class="tag">Secure operations</span><span class="tag">Documentation</span></div>
+                        <a href="vault-credential-workflows.html" class="btn btn-secondary" style="display: inline-block; margin-top: 1rem;">Explore Project</a>
                     </div>
-                </div>
+                </article>
 
-                <!-- Artifact 3 -->
-                <div class="menu-item">
+                <article class="menu-item">
                     <div class="menu-item-content">
+                        <span class="menu-item-badge">Service Reliability</span>
                         <div class="menu-item-header">
-                            <h3>Artifact 3: Encrypted Site-to-Site IPsec VPN</h3>
-                            <span class="menu-item-price">Lab 03</span>
+                            <h3>Guided Network Troubleshooting</h3>
+                            <span class="menu-item-price">Prototype</span>
                         </div>
-                        <p>IKEv2/IPsec tunnel configuration with AES-256 encryption linking two simulated branch routers over an untrusted WAN.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">🛡️ IPsec</span>
-                            <span class="tag">🔑 Cryptography</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                        <p>Explored a voice-enabled assistant concept that turns common connectivity symptoms and service-health signals into structured troubleshooting steps.</p>
+                        <div class="menu-item-tags"><span class="tag">Problem solving</span><span class="tag">Service health</span></div>
+                        <a href="vault-guided-troubleshooting.html" class="btn btn-secondary" style="display: inline-block; margin-top: 1rem;">Explore Project</a>
                     </div>
-                </div>
-
-                <!-- Artifact 4 -->
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <div class="menu-item-header">
-                            <h3>Artifact 4: Wireshark Packet Forensics</h3>
-                            <span class="menu-item-price">Lab 04</span>
-                        </div>
-                        <p>PCAP investigation capturing ARP spoofing, SYN flood signatures, and rogue DHCP server behavior in a controlled sandbox.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">🦈 Wireshark</span>
-                            <span class="tag">🔍 PCAP</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
-                    </div>
-                </div>
-
-                <!-- Artifact 5 -->
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <span class="menu-item-badge">💝 SIEM</span>
-                        <div class="menu-item-header">
-                            <h3>Artifact 5: Suricata IDS & Log Pipeline</h3>
-                            <span class="menu-item-price">Lab 05</span>
-                        </div>
-                        <p>Custom intrusion detection ruleset deployed on a network tap, shipping real-time syslog alerts to a centralized dashboard.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">🚨 IDS/IPS</span>
-                            <span class="tag">📊 Syslog</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
-                    </div>
-                </div>
-
-                <!-- Artifact 6 -->
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <span class="menu-item-badge">🚀 Switching</span>
-                        <div class="menu-item-header">
-                            <h3>Artifact 6: OSPF Multi-Area & HSRP</h3>
-                            <span class="menu-item-price">Lab 06</span>
-                        </div>
-                        <p>Enterprise campus topology utilizing multi-area OSPF route summarization and HSRP first-hop gateway redundancy.</p>
-                        <div class="menu-item-tags">
-                            <span class="tag">📡 OSPF</span>
-                            <span class="tag">🔄 HSRP</span>
-                        </div>
-                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
-                    </div>
-                </div>
-
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- 5. Sanitized Professional Project Section -->
-    <section class="clean-slate" id="clean-slate" aria-labelledby="clean-slate-title">
+    <section class="clean-slate" id="experience" aria-labelledby="experience-title">
         <div class="clean-slate-container">
             <div class="clean-slate-intro">
                 <span class="clean-slate-eyebrow">FEATURED INITIATIVE · SANITIZED SUMMARY</span>
-                <h2 class="section-title" id="clean-slate-title">Operation Clean Slate</h2>
-                <p class="section-subtitle">A structured effort to improve privileged-account hygiene and make secure credential practices easier to follow across network environments.</p>
+                <h2 class="section-title" id="experience-title">Operation Clean Slate</h2>
+                <p class="section-subtitle">A structured effort to improve privileged-account hygiene and make secure credential practices easier to follow.</p>
             </div>
 
             <div class="clean-slate-grid">
                 <article class="clean-slate-card">
                     <span class="clean-slate-step">01 / DISCOVER</span>
                     <h3>Inventory &amp; classification</h3>
-                    <p>Organized account information by authentication type and operational purpose, helping distinguish local, centrally managed, and service identities.</p>
+                    <p>Organized account information by authentication type and operational purpose to clarify how identities are used and managed.</p>
                 </article>
-
                 <article class="clean-slate-card">
                     <span class="clean-slate-step">02 / PRIORITIZE</span>
                     <h3>Risk-focused review</h3>
-                    <p>Reviewed ownership, access, and credential-lifecycle questions, then shaped follow-up work into clear, actionable remediation themes.</p>
+                    <p>Reviewed ownership, access, and credential-lifecycle practices, then organized follow-up work into clear remediation themes.</p>
                 </article>
-
                 <article class="clean-slate-card">
                     <span class="clean-slate-step">03 / DOCUMENT</span>
                     <h3>Practical credential guidance</h3>
-                    <p>Created concise vault onboarding and usage references, distinguishing human-managed passwords from application-to-application secrets and automated rotation workflows.</p>
-                    <div class="clean-slate-tags" aria-label="Documentation topics">
-                        <span>Keeper</span>
-                        <span>Delinea Secret Server</span>
-                        <span>HashiCorp Vault</span>
-                    </div>
+                    <p>Created concise onboarding and usage references to help teams follow consistent practices for managing credentials.</p>
                 </article>
             </div>
 
             <div class="clean-slate-outcome">
                 <h3>What this work demonstrates</h3>
-                <p>Methodical asset review, least-privilege thinking, remediation planning, and clear security documentation—while keeping operationally sensitive details out of public materials.</p>
-                <p class="clean-slate-sanitization">This public summary omits organization names, device and account identifiers, network details, access-group names, and credentials.</p>
+                <p>Methodical review, least-privilege thinking, remediation planning, and clear security documentation—while keeping operationally sensitive details out of public materials.</p>
+                <p class="clean-slate-sanitization">This public summary omits organization names, account identifiers, network details, and credentials.</p>
                 <div style="margin-top: 2rem;">
-                    <a href="clean-slate.html" class="btn btn-primary" style="display: inline-block; margin-right: 1rem;">📑 View Full Clean Slate Documentation</a>
-                    <a href="pam-systems.html" class="btn btn-secondary" style="display: inline-block;">🔑 PAM Systems Guides</a>
+                    <a href="clean-slate.html" class="btn btn-primary" style="display: inline-block; margin-right: 1rem;">View Clean Slate Documentation</a>
+                    <a href="pam-systems.html" class="btn btn-secondary" style="display: inline-block;">PAM Systems Guides</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. About & Credentials Section -->
     <section class="about" id="about">
         <div class="about-content">
             <div class="about-text">
@@ -357,77 +281,79 @@
                 <p>• SAFe Agilist certification</p>
                 <p>• CompTIA Security+ studies in progress</p>
                 <p><strong>Academic foundation:</strong> Networking, information technology security, systems administration, and cloud services.</p>
-                <a href="#contact" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Connect With Me</a>
+                <a href="#home" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Back to Top</a>
             </div>
         </div>
     </section>
 
-    <!-- 7. Terminal Ping / Contact Callout Section -->
-    <section class="newsletter">
+    <section class="newsletter" id="ping" aria-labelledby="ping-title">
         <div class="newsletter-container">
             <div class="newsletter-content">
-                <div class="newsletter-icon">📡</div>
-                <h2>Send a Ping!</h2>
-                <p>Want to collaborate on a network lab, discuss security architecture, or chat about opportunities? Drop your email or reach out directly below.</p>
-                
-                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Ping received! Thanks for reaching out. 💕');">
-                    <input 
-                        type="email" 
-                        class="newsletter-input" 
-                        placeholder="your.email@domain.com" 
-                        required
-                    >
+                <div class="newsletter-icon" aria-hidden="true">📡</div>
+                <h2 id="ping-title">Send a Ping!</h2>
+                <p>Want to discuss networking, security, or a technical project? Send a ping to open your email app.</p>
+                <form class="newsletter-form" id="ping-form" action="mailto:reenstech@gmail.com">
+                    <input type="email" class="newsletter-input" id="ping-email" placeholder="your.email@domain.com" aria-label="Your email address" required>
                     <button type="submit" class="newsletter-submit">Send Ping ✨</button>
                 </form>
-
                 <div class="newsletter-benefits">
                     <div class="newsletter-benefit">Network Engineering</div>
-                    <div class="newsletter-benefit">Cybersecurity & SOC</div>
-                    <div class="newsletter-benefit">Lab Collaborations</div>
+                    <div class="newsletter-benefit">Cybersecurity</div>
+                    <div class="newsletter-benefit">Project Collaboration</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 8. Footer / Links -->
     <footer id="contact">
         <div class="footer-content">
             <div class="footer-grid">
                 <div class="footer-section">
                     <h3>Reen's Tech Vault</h3>
-                    <p>Personal Network Engineering & Cybersecurity Portfolio.</p>
+                    <p>Network engineering, cybersecurity, and technical projects.</p>
                     <p>CCNA · Security+ studies</p>
                 </div>
                 <div class="footer-section">
                     <h3>Direct Links</h3>
-                    <a href="mailto:reenstech@gmail.com">✉️ reenstech@gmail.com</a>
-                    <a href="https://github.com/reens-tech/portfolio" target="_blank">💻 GitHub Repositories</a>
-                    <div class="social-links">
-                        <a href="#" aria-label="GitHub">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8DC4B2">
-                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                            </svg>
-                        </a>
-                        <a href="#" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8DC4B2">
-                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                            </svg>
-                        </a>
-                    </div>
+                    <a href="mailto:reenstech@gmail.com">Email</a>
+                    <a href="https://github.com/reens-tech/portfolio" target="_blank" rel="noopener noreferrer">GitHub Repositories</a>
                 </div>
                 <div class="footer-section">
                     <h3>Currently Exploring</h3>
-                    <p>• Python Network Automation</p>
-                    <p>• Cloud Security Architecture</p>
-                    <p>• Active Directory Hardening</p>
+                    <p>Python Network Automation</p>
+                    <p>Cloud Security</p>
+                    <p>Infrastructure Hardening</p>
                 </div>
             </div>
             <div class="copyright">
                 <p>© 2026 Reen's Tech Vault. Built with ♡ and packets.</p>
-                <p style="margin-top: 0.5rem;">Template base by <a href="https://www.tooplate.com" target="_blank" rel="nofollow" style="color: #B5EAD7; text-decoration: none; font-weight: 600;">Tooplate</a></p>
+                <p style="margin-top: 0.5rem;">High-level professional overview</p>
             </div>
         </div>
     </footer>
-    <script src="vault-portfolio.js"></script>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('active');
+                document.querySelector('.menu-toggle').classList.remove('active');
+            });
+        });
+
+        document.getElementById('ping-form').addEventListener('submit', event => {
+            event.preventDefault();
+            const email = document.getElementById('ping-email').value;
+            const subject = encodeURIComponent('A ping from your portfolio');
+            const body = encodeURIComponent(`Hi Reen,\n\nMy email: ${email}\n\n`);
+            window.location.href = `mailto:reenstech@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
 </body>
 </html>

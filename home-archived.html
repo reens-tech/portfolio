@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<!--
+
+    Tooplate 2168 Sweet Bakery
+
+    https://www.tooplate.com/view/2168-sweet-bakery
+
+    Free HTML CSS Template
+
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Reen's Tech Vault - Network Engineering & Cybersecurity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vault-portfolio.css">
+    <style>
+        /* Override blue hero background to match the warm cream/pastel About section */
+        .hero-wrapper { background: #C8B9F0 !important; background-color: #C8B9F0 !important; }
+        .hero { background: #FFF9FF !important; background-color: #FFF9FF !important; }
+        /* Retro terminal typography across headings and nav */
+        h1, h2, h3, .section-title, nav a, .btn {
+            font-family: 'VT323', monospace !important;
+            letter-spacing: 1px;
+        }
+        h1 { font-size: 3.4rem !important; line-height: 1.1 !important; }
+        .section-title { font-size: 2.8rem !important; }
+        nav a { font-size: 1.4rem !important; }
+    </style>
+</head>
+<body>
+    <!-- Floating decorative elements -->
+    <div class="float-decoration sparkle sparkle-1">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 0L22.5 17.5L40 20L22.5 22.5L20 40L17.5 22.5L0 20L17.5 17.5L20 0Z" fill="#FFB4A2" opacity="0.6"/>
+        </svg>
+    </div>
+    <div class="float-decoration sparkle sparkle-2">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 0L17 13L30 15L17 17L15 30L13 17L0 15L13 13L15 0Z" fill="#D4C5F9" opacity="0.6"/>
+        </svg>
+    </div>
+    <div class="float-decoration sparkle sparkle-3">
+        <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.5 0L19.5 15.5L35 17.5L19.5 19.5L17.5 35L15.5 19.5L0 17.5L15.5 15.5L17.5 0Z" fill="#B8E6D5" opacity="0.6"/>
+        </svg>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-wrapper">
+            <div class="logo" style="font-family: 'VT323', monospace; font-size: 2rem; color: #f4309c; letter-spacing: 1px;">
+                <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="45" r="35" fill="#FFB4A2"/>
+                    <circle cx="38" cy="38" r="5" fill="#8DC4B2"/>
+                    <circle cx="62" cy="38" r="5" fill="#8DC4B2"/>
+                    <path d="M35 55Q50 65 65 55" stroke="#8DC4B2" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <circle cx="30" cy="35" r="8" fill="#FFD4C4"/>
+                    <circle cx="70" cy="35" r="8" fill="#FFD4C4"/>
+                </svg>
+                reens-tech
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="mainNav">
+                <a href="index.html">~/home</a>
+                <a href="vault.html">~/vault</a>
+                <a href="clean-slate.html">~/clean-slate</a>
+                <a href="pam-systems.html">~/credentials</a>
+                <a href="gadgets.html">~/gadgets</a>
+                <a href="#about">~/certs</a>
+                <a href="#contact">~/ping</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <div class="hero-wrapper">
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Welcome to Reen's Tech Vault 🛡️</h1>
+                <p>Hey! I'm Reen, a network and security enthusiast. This is my personal playground for learning networking, building secure systems, and experimenting with real-world infrastructure challenges.</p>
+                <div class="hero-buttons">
+                    <a href="vault.html" class="btn btn-primary">Open The Vault</a>
+                    <a href="#about" class="btn btn-secondary">My Credentials</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 2. Featured Lab Build Section -->
+    <section class="todays-special">
+        <div class="special-container">
+            <div style="text-align: center;">
+                <span class="special-badge">⚡ PINNED LAB BUILD ⚡</span>
+                <h2 class="section-title" style="margin-bottom: 0.5rem;">Zero-Trust Home Lab Perimeter</h2>
+                <p class="section-subtitle">My flagship multi-VLAN firewall and intrusion detection sandbox 🎯</p>
+            </div>
+            
+            <div class="special-content">
+                <div class="special-details">
+                    <div class="special-meta">
+                        <span class="special-tag">🛡️ Flagship Lab</span>
+                        <div class="stock-indicator">
+                            <div>⚡ Status: <strong>Active & Documented</strong></div>
+                            <div class="stock-bar">
+                                <div class="stock-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h2>Artifact 00 - Enterprise Firewall Mesh</h2>
+                    
+                    <div class="special-price-row">
+                        <span class="special-original-price">802.1Q</span>
+                        <span class="special-price">pfSense + Suricata</span>
+                        <span class="special-discount">Verified</span>
+                    </div>
+
+                    <p class="special-description">
+                        A segmented virtualized lab network built to simulate enterprise perimeter defense. Features isolated VLANs for management, DMZ, and IoT traffic, stateful firewall rules, deep packet inspection (DPI), and centralized SIEM log forwarding.
+                    </p>
+
+                    <div class="countdown-container">
+                        <div class="countdown-label">⏰ Lab Telemetry & Architecture Specs:</div>
+                        <div class="countdown">
+                            <div class="countdown-item">
+                                <span class="countdown-number" id="days">06</span>
+                                <span class="countdown-label-text">VLANs</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" id="hours">24</span>
+                                <span class="countdown-label-text">ACLs</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" id="minutes">03</span>
+                                <span class="countdown-label-text">Subnets</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" id="seconds">01</span>
+                                <span class="countdown-label-text">SIEM Node</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="special-cta">
+                        <a href="vault.html" class="btn-special" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;"><span>🔒 Explore Project Details</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Core Skills Section -->
+    <section class="features">
+        <h2 class="section-title">What I'm Learning 🌱</h2>
+        <p class="section-subtitle">Topics I focus on in my homelab and personal projects</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" fill="#FFD4C4"/>
+                    <path d="M30 45L45 60L70 35" stroke="#8DC4B2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h3>Routing & Switching</h3>
+                <p>OSPF, EIGRP, BGP multi-homing, Spanning Tree, EtherChannel, and inter-VLAN routing. Building redundant networks from the ground up.</p>
+            </div>
+            <div class="feature-card">
+                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 20L60 45H80L65 58L72 83L50 68L28 83L35 58L20 45H40L50 20Z" fill="#FFB8D2"/>
+                </svg>
+                <h3>Network Security & SOC</h3>
+                <p>Network packet analysis, detecting suspicious traffic, threat hunting, and responding to security alerts.</p>
+            </div>
+            <div class="feature-card">
+                <svg class="feature-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="35" cy="40" r="20" fill="#B8E6D5"/>
+                    <circle cx="65" cy="40" r="20" fill="#D4C5F9"/>
+                    <circle cx="50" cy="60" r="20" fill="#FFB4A2"/>
+                </svg>
+                <h3>Zero-Trust & Tunneling</h3>
+                <p>Encrypted VPN tunnels, limiting what users can access (principle of least privilege), and protecting data in transit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Vault / Portfolio Artifacts Section -->
+    <section class="menu" id="menu">
+        <div class="menu-container">
+        <h2 class="section-title">The Vault: My Projects & Experiments 💻</h2>
+        <p class="section-subtitle">A collection of my networking labs and security builds</p>
+            <div class="menu-grid">
+                
+                <!-- Artifact 1 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <span class="menu-item-badge">⭐ CCNA Lab</span>
+                        <div class="menu-item-header">
+                            <h3>Artifact 1: BGP Multi-Homing Topology</h3>
+                            <span class="menu-item-price">Lab 01</span>
+                        </div>
+                        <p>Dual-ISP redundant border gateway protocol lab demonstrating automatic route failover, AS-path prepending, and load balancing.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">🌐 BGP</span>
+                            <span class="tag">⚡ Failover</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+                <!-- Artifact 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <span class="menu-item-badge">🔥 Security+</span>
+                        <div class="menu-item-header">
+                            <h3>Artifact 2: Zero-Trust VLAN Segmentation</h3>
+                            <span class="menu-item-price">Lab 02</span>
+                        </div>
+                        <p>Granular firewall policy matrix isolating untrusted devices from core servers to prevent lateral movement across subnets.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">🔒 Zero-Trust</span>
+                            <span class="tag">🧱 ACLs</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+                <!-- Artifact 3 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Artifact 3: Encrypted Site-to-Site IPsec VPN</h3>
+                            <span class="menu-item-price">Lab 03</span>
+                        </div>
+                        <p>IKEv2/IPsec tunnel configuration with AES-256 encryption linking two simulated branch routers over an untrusted WAN.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">🛡️ IPsec</span>
+                            <span class="tag">🔑 Cryptography</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+                <!-- Artifact 4 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Artifact 4: Wireshark Packet Forensics</h3>
+                            <span class="menu-item-price">Lab 04</span>
+                        </div>
+                        <p>PCAP investigation capturing ARP spoofing, SYN flood signatures, and rogue DHCP server behavior in a controlled sandbox.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">🦈 Wireshark</span>
+                            <span class="tag">🔍 PCAP</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+                <!-- Artifact 5 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <span class="menu-item-badge">💝 SIEM</span>
+                        <div class="menu-item-header">
+                            <h3>Artifact 5: Suricata IDS & Log Pipeline</h3>
+                            <span class="menu-item-price">Lab 05</span>
+                        </div>
+                        <p>Custom intrusion detection ruleset deployed on a network tap, shipping real-time syslog alerts to a centralized dashboard.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">🚨 IDS/IPS</span>
+                            <span class="tag">📊 Syslog</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+                <!-- Artifact 6 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <span class="menu-item-badge">🚀 Switching</span>
+                        <div class="menu-item-header">
+                            <h3>Artifact 6: OSPF Multi-Area & HSRP</h3>
+                            <span class="menu-item-price">Lab 06</span>
+                        </div>
+                        <p>Enterprise campus topology utilizing multi-area OSPF route summarization and HSRP first-hop gateway redundancy.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">📡 OSPF</span>
+                            <span class="tag">🔄 HSRP</span>
+                        </div>
+                        <button class="add-to-cart"><span>View Writeup ♡</span></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sanitized Professional Project Section -->
+    <section class="clean-slate" id="clean-slate" aria-labelledby="clean-slate-title">
+        <div class="clean-slate-container">
+            <div class="clean-slate-intro">
+                <span class="clean-slate-eyebrow">FEATURED INITIATIVE · SANITIZED SUMMARY</span>
+                <h2 class="section-title" id="clean-slate-title">Operation Clean Slate</h2>
+                <p class="section-subtitle">A structured effort to improve privileged-account hygiene and make secure credential practices easier to follow across network environments.</p>
+            </div>
+
+            <div class="clean-slate-grid">
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">01 / DISCOVER</span>
+                    <h3>Inventory &amp; classification</h3>
+                    <p>Organized account information by authentication type and operational purpose, helping distinguish local, centrally managed, and service identities.</p>
+                </article>
+
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">02 / PRIORITIZE</span>
+                    <h3>Risk-focused review</h3>
+                    <p>Reviewed ownership, access, and credential-lifecycle questions, then shaped follow-up work into clear, actionable remediation themes.</p>
+                </article>
+
+                <article class="clean-slate-card">
+                    <span class="clean-slate-step">03 / DOCUMENT</span>
+                    <h3>Practical credential guidance</h3>
+                    <p>Created concise vault onboarding and usage references, distinguishing human-managed passwords from application-to-application secrets and automated rotation workflows.</p>
+                    <div class="clean-slate-tags" aria-label="Documentation topics">
+                        <span>Keeper</span>
+                        <span>Delinea Secret Server</span>
+                        <span>HashiCorp Vault</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="clean-slate-outcome">
+                <h3>What this work demonstrates</h3>
+                <p>Methodical asset review, least-privilege thinking, remediation planning, and clear security documentation—while keeping operationally sensitive details out of public materials.</p>
+                <p class="clean-slate-sanitization">This public summary omits organization names, device and account identifiers, network details, access-group names, and credentials.</p>
+                <div style="margin-top: 2rem;">
+                    <a href="clean-slate.html" class="btn btn-primary" style="display: inline-block; margin-right: 1rem;">📑 View Full Clean Slate Documentation</a>
+                    <a href="pam-systems.html" class="btn btn-secondary" style="display: inline-block;">🔑 PAM Systems Guides</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. About & Credentials Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About &amp; Credentials</h2>
+                <p>I work at the intersection of network engineering, security operations, and technical product delivery. I enjoy turning complex operational needs into practical, secure, and repeatable solutions.</p>
+                <p><strong>Certifications &amp; learning:</strong></p>
+                <p>• CCNA-certified network professional</p>
+                <p>• SAFe Agilist certification</p>
+                <p>• CompTIA Security+ studies in progress</p>
+                <p><strong>Academic foundation:</strong> Networking, information technology security, systems administration, and cloud services.</p>
+                <a href="#contact" class="btn btn-primary" style="margin-top: 1rem; display: inline-block;">Connect With Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Terminal Ping / Contact Callout Section -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">📡</div>
+                <h2>Send a Ping!</h2>
+                <p>Want to collaborate on a network lab, discuss security architecture, or chat about opportunities? Drop your email or reach out directly below.</p>
+                
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Ping received! Thanks for reaching out. 💕');">
+                    <input 
+                        type="email" 
+                        class="newsletter-input" 
+                        placeholder="your.email@domain.com" 
+                        required
+                    >
+                    <button type="submit" class="newsletter-submit">Send Ping ✨</button>
+                </form>
+
+                <div class="newsletter-benefits">
+                    <div class="newsletter-benefit">Network Engineering</div>
+                    <div class="newsletter-benefit">Cybersecurity & SOC</div>
+                    <div class="newsletter-benefit">Lab Collaborations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer / Links -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Reen's Tech Vault</h3>
+                    <p>Personal Network Engineering & Cybersecurity Portfolio.</p>
+                    <p>CCNA · Security+ studies</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Direct Links</h3>
+                    <a href="mailto:reenstech@gmail.com">✉️ reenstech@gmail.com</a>
+                    <a href="https://github.com/reens-tech/portfolio" target="_blank">💻 GitHub Repositories</a>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8DC4B2">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8DC4B2">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Currently Exploring</h3>
+                    <p>• Python Network Automation</p>
+                    <p>• Cloud Security Architecture</p>
+                    <p>• Active Directory Hardening</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2026 Reen's Tech Vault. Built with ♡ and packets.</p>
+                <p style="margin-top: 0.5rem;">Template base by <a href="https://www.tooplate.com" target="_blank" rel="nofollow" style="color: #B5EAD7; text-decoration: none; font-weight: 600;">Tooplate</a></p>
+            </div>
+        </div>
+    </footer>
+    <script src="vault-portfolio.js"></script>
+</body>
+</html>
